@@ -179,3 +179,4 @@ vexatious
 insipid
 conscientious
 cumbersome
+concise
