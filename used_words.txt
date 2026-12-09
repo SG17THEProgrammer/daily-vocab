@@ -181,3 +181,4 @@ conscientious
 cumbersome
 concise
 oblivious
+verbatim
