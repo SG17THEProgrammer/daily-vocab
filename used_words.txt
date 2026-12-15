@@ -182,3 +182,4 @@ cumbersome
 concise
 oblivious
 verbatim
+ameliorate
