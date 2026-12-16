@@ -183,3 +183,4 @@ concise
 oblivious
 verbatim
 ameliorate
+perceptive
