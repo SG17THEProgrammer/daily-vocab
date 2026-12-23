@@ -185,3 +185,4 @@ verbatim
 ameliorate
 perceptive
 pervasive
+discerning
