@@ -226,3 +226,4 @@ alacrity
 adamant
 sublime
 equivocal
+tenet
