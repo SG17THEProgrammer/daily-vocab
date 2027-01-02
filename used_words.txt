@@ -227,3 +227,4 @@ adamant
 sublime
 equivocal
 tenet
+tenuous
